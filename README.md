@@ -1,17 +1,14 @@
-![red — software and security](banner.svg)
+# red
 
-**I build tools where software and security meet** — from testing web apps to spotting phishing in the browser.
+I build software and work on cybersecurity projects.
 
-### `01` / Selected work
+## Selected work
 
-| [**pentry ↗**](https://github.com/redig-01/pentry) | [**Phishiphy ↗**](https://github.com/redig-01/Phishiphy) |
-| :--- | :--- |
-| **TypeScript · Security testing** — Automated tests for Node.js web apps. Catch regressions in Vitest, Jest and GitHub Actions. | **JavaScript · Browser security** — Real-time phishing detection for Gmail, built as a Chrome MV3 extension. |
+**[pentry](https://github.com/redig-01/pentry)** · TypeScript  
+Security testing for Node.js web applications, with Vitest, Jest and GitHub Actions.
 
-### `02` / More to explore
+**[Phishiphy](https://github.com/redig-01/Phishiphy)** · JavaScript  
+A Chrome extension for real-time phishing detection in Gmail.
 
-[**network-scanner**](https://github.com/redig-01/network-scanner) · Python  /  [**WatchThePot**](https://github.com/redig-01/WatchThePot) · Python
-
----
-
-`BUILD · TEST · IMPROVE`  /  [**Explore all repositories ↗**](https://github.com/redig-01?tab=repositories)
+**[network-scanner](https://github.com/redig-01/network-scanner)** · Python  
+NetRecon uses Nmap for network reconnaissance and exports HTML and JSON reports.
