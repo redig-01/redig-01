@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.svg" alt="red — software, security and open source" width="100%"></p>
+<p align="center"><img src="./github-banner.png" alt="red — software, security and open source" width="100%"></p>
 
 <h2 align="center">Hey, I'm red</h2>
 <p align="center">Software builder · Cybersecurity · Open source</p>
